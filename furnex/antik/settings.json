@@ -1,0 +1,180 @@
+{
+    "1454746520078385194": {
+        "guildMemberRemove": {
+            "logs": null,
+            "time_limit": 10000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Удаление пользователя",
+            "whitelist": [],
+            "value": "guildMemberRemove"
+        },
+        "guildBanAdd": {
+            "logs": null,
+            "time_limit": 10000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Бан пользователя",
+            "whitelist": [],
+            "value": "guildBanAdd"
+        },
+        "guildBanRemove": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Разбан пользователя",
+            "whitelist": [],
+            "value": "guildBanRemove"
+        },
+        "roleUpdate": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Изменение роли",
+            "whitelist": [],
+            "value": "roleUpdate"
+        },
+        "roleCreate": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Создание роли",
+            "whitelist": [],
+            "value": "roleCreate"
+        },
+        "roleDelete": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Удаление роли",
+            "whitelist": [],
+            "value": "roleDelete"
+        },
+        "channelUpdate": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Обновление канала",
+            "whitelist": [],
+            "value": "channelUpdate"
+        },
+        "channelDelete": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Удаление канала",
+            "whitelist": [],
+            "value": "channelDelete"
+        },
+        "channelCreate": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Создание канала",
+            "whitelist": [],
+            "value": "channelCreate"
+        },
+        "emojiDelete": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Удаление эмодзи",
+            "whitelist": [],
+            "value": "emojiDelete"
+        },
+        "BotAdd": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Добавление бота",
+            "whitelist": [],
+            "value": "BotAdd"
+        },
+        "TimeoutAdd": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Выдача таймаута",
+            "whitelist": [],
+            "value": "TimeoutAdd"
+        },
+        "TimeoutRemove": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Снятие таймаута",
+            "whitelist": [],
+            "value": "TimeoutRemove"
+        },
+        "MemberRolesUpdate": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "state": "Снятие ролей",
+            "name": "Обновление ролей пользователя",
+            "whitelist": [],
+            "value": "MemberRolesUpdate"
+        },
+        "UseWebhook": {
+            "state": "Выключено",
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 3,
+            "name": "Использование вебхука",
+            "value": "UseWebhook"
+        },
+        "MentionEveryone": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 1,
+            "state": "Снятие ролей",
+            "name": "Everyone message",
+            "whitelist": [],
+            "value": "MentionEveryone"
+        },
+        "MemberAdminRoleAdd": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 1,
+            "state": "Снятие ролей",
+            "name": "Выдача админки",
+            "whitelist": [],
+            "value": "MemberAdminRoleAdd"
+        },
+        "MemberNicknameUpdate": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 1,
+            "state": "Снятие ролей",
+            "name": "Изменение никнейма пользователя",
+            "whitelist": [],
+            "value": "MemberNicknameUpdate"
+        },
+        "GuildUpdate": {
+            "logs": null,
+            "time_limit": 5000,
+            "actions_limit": 1,
+            "state": "Снятие ролей",
+            "name": "Изменение сервера",
+            "whitelist": [],
+            "value": "GuildUpdate"
+        },
+        "whitelistGlobal": [],
+        "config-whitelist": [],
+        "quarantineRole": "1454746520413798515",
+        "protectedChannels": [
+            "1454746521089216641"
+        ]
+    }
+}
